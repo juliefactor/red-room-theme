@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<style>
+.sway { animation: sway 14s ease-in-out infinite alternate; transform-origin: 800px 0px; }
+.breathe { animation: breathe 7s ease-in-out infinite alternate; }
+.blink { animation: blink 7s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes sway { from { transform: translateX(-6px) skewX(0.3deg); } to { transform: translateX(6px) skewX(-0.3deg); } }
+@keyframes breathe { from { opacity: 0.88; } to { opacity: 1; } }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+</style>
+<defs>
+<linearGradient id="fold" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#3f050b"/><stop offset="0.35" stop-color="#85111c"/>
+<stop offset="0.5" stop-color="#b01e29"/><stop offset="0.65" stop-color="#85111c"/>
+<stop offset="1" stop-color="#3f050b"/>
+</linearGradient>
+<pattern id="curtain" width="96" height="1000" patternUnits="userSpaceOnUse">
+<rect width="96" height="1000" fill="url(#fold)"/>
+</pattern>
+<pattern id="chevron" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="scale(1 0.42)">
+<rect width="120" height="120" fill="#e9e1d2"/>
+<path d="M0 0L60 60L120 0V60L60 120L0 60Z" fill="#0b0607"/>
+</pattern>
+<linearGradient id="floorShade" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0.85"/><stop offset="1" stop-color="#000" stop-opacity="0.35"/>
+</linearGradient>
+<radialGradient id="glow">
+<stop offset="0" stop-color="#ffe7a8" stop-opacity="1"/>
+<stop offset="0.35" stop-color="#f2b860" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#c0402a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="eyeGlow">
+<stop offset="0" stop-color="#ffc24a" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#ff8a1a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="pool">
+<stop offset="0" stop-color="#ffe2a0" stop-opacity="1"/>
+<stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="#0d0405"/>
+<!-- curtains -->
+<g class="sway"><rect x="-40" y="0" width="1680" height="700" fill="url(#curtain)"/></g>
+<rect x="0" y="0" width="1600" height="700" fill="#000" opacity="0.27"/>
+<!-- chevron floor -->
+<rect x="0" y="690" width="1600" height="310" fill="url(#chevron)"/>
+<rect x="0" y="690" width="1600" height="310" fill="url(#floorShade)"/>
+<rect x="0" y="686" width="1600" height="8" fill="#050203"/>
+<!-- the lamp, bottom right -->
+<svg x="0" y="0" width="1600" height="1000" viewBox="0 0 1000 1000" preserveAspectRatio="xMaxYMax meet" overflow="visible">
+<g class="breathe">
+<circle cx="810" cy="430" r="327" fill="url(#glow)" opacity="0.65"/>
+<ellipse cx="810" cy="905" rx="265" ry="48" fill="url(#pool)" opacity="0.42"/>
+</g>
+<rect x="806" y="470" width="8" height="420" fill="#1a0f0a"/>
+<ellipse cx="810" cy="895" rx="48" ry="9" fill="#120a07"/>
+<path d="M760 470L860 470L842 390L778 390Z" fill="#d7b675"/>
+<path d="M760 470L860 470L856 462L764 462Z" fill="#6b4a22" opacity="0.6"/>
+<!-- the owl, perched on the lamp -->
+<g transform="translate(810 391)">
+<path d="M-36 -4C-48 -50 -40 -98 -30 -112L-34 -140L-14 -119C-6 -122 6 -122 14 -119L34 -140L30 -112C40 -98 48 -50 36 -4Z" fill="#24140d"/>
+<path d="M-36 -4C-48 -50 -40 -98 -30 -112L-34 -140L-14 -119C-6 -122 6 -122 14 -119L34 -140L30 -112C40 -98 48 -50 36 -4" fill="none" stroke="#d7b675" stroke-width="2" opacity="0.60"/>
+<path d="M-36 -8C-46 -40 -42 -70 -28 -82C-31 -52 -28 -26 -18 -4Z" fill="#170c07"/>
+<path d="M36 -8C46 -40 42 -70 28 -82C31 -52 28 -26 18 -4Z" fill="#170c07"/>
+<ellipse cx="0" cy="-40" rx="22" ry="32" fill="#3d2618"/>
+<path d="M-12 -56l4 5l4 -5M4 -56l4 5l4 -5M-12 -40l4 5l4 -5M4 -40l4 5l4 -5M-4 -24l4 5l4 -5" fill="none" stroke="#24140d" stroke-width="2"/>
+<circle cx="-14" cy="-96" r="18" fill="#3a2416"/><circle cx="14" cy="-96" r="18" fill="#3a2416"/>
+<g class="breathe"><circle cx="0" cy="-96" r="56" fill="url(#eyeGlow)" opacity="0.53"/></g>
+<g class="blink" opacity="0.92">
+<circle cx="-14" cy="-96" r="12" fill="#ffc24a"/><circle cx="14" cy="-96" r="12" fill="#ffc24a"/>
+<circle cx="-14" cy="-96" r="8" fill="#f59a1c"/><circle cx="14" cy="-96" r="8" fill="#f59a1c"/>
+<circle cx="-14" cy="-95" r="5" fill="#0a0303"/><circle cx="14" cy="-95" r="5" fill="#0a0303"/>
+<circle cx="-16" cy="-98" r="1.6" fill="#fff3d0"/><circle cx="12" cy="-98" r="1.6" fill="#fff3d0"/>
+</g>
+<path d="M-4 -86L0 -76L4 -86Z" fill="#c9a24a"/>
+<path d="M-12 -2v7M-7 -2v7M7 -2v7M12 -2v7" stroke="#c9a24a" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>
+</svg>
