@@ -1,0 +1,1 @@
+{ "name": "red-room", "version": "0.1.1", "description": "A Twin Peaks Red Room look: the lamp burns brighter as the context window fills.", "types": "./types/index.d.ts" }
