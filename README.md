@@ -1,5 +1,9 @@
 # Red Room
 
+![The Red Room backdrop: red curtains over a black-and-cream chevron floor, with an owl perched on a glowing floor lamp](assets/preview.svg)
+
+*The backdrop with the conversation about 70% full. The lamp starts dim and brightens as the context window fills.*
+
 A Twin Peaks inspired look for Claude Code sessions in the Claude desktop and mobile apps: red velvet curtains, a black-and-cream chevron floor, cream serif type on oxblood, and a low, slow ambience with soft bells.
 
 An owl sits on a floor lamp in the corner. As the conversation's context window fills, the lamp burns brighter and wider and the owl's eyes glow stronger. Lines appear at 50%, 75% and 90%. Dark mode only; the terminal draws no themes.
