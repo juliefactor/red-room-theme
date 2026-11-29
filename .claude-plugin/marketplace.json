@@ -1,0 +1,5 @@
+{
+  "name": "red-room",
+  "owner": { "name": "juliefactor" },
+  "plugins": [{ "name": "red-room", "source": "./" }]
+}
